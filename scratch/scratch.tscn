@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dktfc6dtpe0rp"]
+
+[ext_resource type="Script" uid="uid://dtc5yqeaek3be" path="res://scratch.gd" id="1_34kbd"]
+
+[node name="Scratch" type="Node" unique_id=1332948514]
+script = ExtResource("1_34kbd")
+
+[node name="Label" type="Label" parent="." unique_id=1846273715]
+offset_right = 40.0
+offset_bottom = 23.0

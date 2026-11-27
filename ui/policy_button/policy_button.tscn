@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b3yiut5uojvuk"]
+
+[ext_resource type="Script" uid="uid://coc2ylkxn78ix" path="res://ui/policy_button/policy_button.gd" id="1_sa6dq"]
+
+[node name="PolicyButton" type="Button" unique_id=347980707]
+script = ExtResource("1_sa6dq")

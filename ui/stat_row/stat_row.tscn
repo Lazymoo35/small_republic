@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://3povci67xmw4"]
+
+[ext_resource type="Script" uid="uid://be0h4owkcsa7i" path="res://ui/stat_row/stat_row.gd" id="1_fqyni"]
+
+[node name="StatRow" type="HBoxContainer" unique_id=1326861862]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fqyni")
+
+[node name="NameLabel" type="Label" parent="." unique_id=2033940729]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Treasury"
+
+[node name="ValueLabel" type="Label" parent="." unique_id=863051852]
+unique_name_in_owner = true
+layout_mode = 2
+text = "100"
+
+[node name="TrendLabel" type="Label" parent="." unique_id=1715209890]
+layout_mode = 2
+text = "▲"
