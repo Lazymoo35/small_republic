@@ -5,6 +5,7 @@
 [ext_resource type="Theme" uid="uid://dgwkljytscpay" path="res://ui/theme/main_theme.tres" id="1_lquwl"]
 [ext_resource type="PackedScene" uid="uid://b3yiut5uojvuk" path="res://ui/policy_button/policy_button.tscn" id="3_h2yge"]
 [ext_resource type="Script" uid="uid://cgb805jqchhgp" path="res://turn_text.gd" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://lvje3vhvhsnj" path="res://game/game_state.gd" id="6_7mycd"]
 
 [sub_resource type="InputEventKey" id="InputEventKey_h2yge"]
 device = -1
@@ -185,10 +186,14 @@ size_flags_horizontal = 3
 layout_mode = 2
 text = "Turn 1"
 script = ExtResource("4_1bvp3")
-announcer = NodePath("../../../..")
+announcer = NodePath("../../../../GameState")
 
 [node name="EndTurnButton" type="Button" parent="MarginContainer/Layout/BottomBar" unique_id=176277080]
 unique_name_in_owner = true
 layout_mode = 2
 shortcut = SubResource("Shortcut_1bvp3")
 text = "END TURN"
+
+[node name="GameState" type="Node" parent="." unique_id=1284141001]
+unique_name_in_owner = true
+script = ExtResource("6_7mycd")
