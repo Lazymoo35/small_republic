@@ -6,10 +6,17 @@ var factions: Array[Faction] = [
 ]
 
 func _ready() -> void:
-	factions[0].support = 70
-	for faction in factions:
-		print(faction.title + "'s support is: " + str(faction.support) + "%\n" + "The stance is: " + faction.mood() )
-	print(Faction.Mood)
+	var game := GameState.new()
+	add_child(game)
+	for turn in 5:
+		game.next_turn()
+	print("Treasury: " + str(game.get_stat(game.Stat.TREASURY)) + "\nTurn: " + str(game.turn))
+
+#func _ready() -> void:
+	#factions[0].support = 70
+	#for faction in factions:
+		#print(faction.title + "'s support is: " + str(faction.support) + "%\n" + "The stance is: " + faction.mood() )
+	#print(Faction.Mood)
 	
 
 #func _ready() -> void:

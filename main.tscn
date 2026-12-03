@@ -87,14 +87,14 @@ symbol = "$"
 stat_name = "Treasury"
 
 [node name="ApprovalRow" parent="MarginContainer/Layout/Body/LeftPanel/StatsList" unique_id=1491022591 instance=ExtResource("1_ig7tw")]
+unique_name_in_owner = true
 layout_mode = 2
 stat_name = "Approval"
-value_num = 50
 
 [node name="StabilityRow" parent="MarginContainer/Layout/Body/LeftPanel/StatsList" unique_id=1611086525 instance=ExtResource("1_ig7tw")]
+unique_name_in_owner = true
 layout_mode = 2
 stat_name = "Stability"
-value_num = 75
 
 [node name="CenterPanel" type="PanelContainer" parent="MarginContainer/Layout/Body" unique_id=1634266833]
 layout_mode = 2

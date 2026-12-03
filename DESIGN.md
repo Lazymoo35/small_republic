@@ -33,3 +33,8 @@ FACTIONS:
  This faction design refers to a different setting option being the revolutionary years of post-independence, which means a possible change to starting year to 1948.
 
  Considering using Triwulan I - IV replacing the SEASONS
+
+RULES:
+- TREASURY: Can go below 0 (debt), but will affect stability negatively
+- APPROVAL: 0-100 only, increments of 25 will affect stability and ease of policies effects
+- STABILITY: 0-100 only, increments of 25 will affect approval and cost of policies
